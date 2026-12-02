@@ -1,13 +1,13 @@
 [
   {
-    "datetime": 1792342048,
+    "datetime": 1796183051,
     "files": [
       {
-        "filename": "lineage-24.0-20261018-UNOFFICIAL-hoang-athena.zip",
+        "filename": "lineage-24.0-20261202-UNOFFICIAL-hoang-athena.zip",
         "os_sdk_level": 37,
-        "sha256": "1f657024b841c926e635735db81f127cee4fc2f003c4bb533fb25ebd5afae891",
-        "size": 1480748253,
-        "url": "https://github.com/nghoang290390-dotcom/key2-ota/releases/download/lineage-24.0-20261018-UNOFFICIAL-hoang-athena/lineage-24.0-20261018-UNOFFICIAL-hoang-athena.zip",
+        "sha256": "466d052bb218e0f10c0c2eed549990e8296febf8e8a0afe1ed6611b7c0e278aa",
+        "size": 1510988032,
+        "url": "https://github.com/nghoang290390-dotcom/key2-ota/releases/download/lineage-24.0-20261202-UNOFFICIAL-hoang-athena/lineage-24.0-20261202-UNOFFICIAL-hoang-athena.zip",
         "os_patch_level": "2026-09-01",
         "ota_property_files": "metadata:69:332,metadata.pb:469:213"
       }
