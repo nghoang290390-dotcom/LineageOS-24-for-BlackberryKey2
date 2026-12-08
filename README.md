@@ -82,7 +82,6 @@ Special thanks to:
 - FumoEnterprises and the original BlackBerry KEY2 developers.
 - Igor Belwon and upstream device contributors.
 - dianlujitao and upstream kernel contributors.
-- kurdworld.
 - The LineageOS Team.
 - The Android Open Source Project.
 - The Linux Kernel community.
