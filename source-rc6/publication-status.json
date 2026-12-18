@@ -1,0 +1,68 @@
+{
+  "status": "SOURCE_PUBLICATION_PARTIAL",
+  "published_projects": [
+    "build/make",
+    "external/skia",
+    "frameworks/hardware/interfaces",
+    "frameworks/native",
+    "hardware/lineage/interfaces",
+    "hardware/qcom-caf/sdm660/audio",
+    "packages/apps/LineageParts",
+    "packages/apps/Settings",
+    "system/core",
+    "system/sepolicy",
+    "system/zygote",
+    "device/blackberry/athena",
+    "device/blackberry/sdm660-common",
+    "kernel/blackberry/sdm660-4p19"
+  ],
+  "patch_projects": [
+    "external/XMP-Toolkit-SDK",
+    "external/google-highway",
+    "frameworks/base",
+    "packages/apps/AudioFX",
+    "system/tools/hidl"
+  ],
+  "manifest_project_count": 1243,
+  "blockers": [
+    {
+      "path": "external/XMP-Toolkit-SDK",
+      "reason": "Public base fetch not independently tested"
+    },
+    {
+      "path": "external/google-highway",
+      "reason": "Public base fetch not independently tested"
+    },
+    {
+      "path": "frameworks/base",
+      "reason": "Public base fetch not independently tested"
+    },
+    {
+      "path": "packages/apps/AudioFX",
+      "reason": "Public base fetch not independently tested"
+    },
+    {
+      "path": "system/tools/hidl",
+      "reason": "Public base fetch not independently tested"
+    },
+    {
+      "path": "vendor/blackberry/athena",
+      "reason": "RC6 change not publicly available"
+    }
+  ],
+  "external_dependencies": [
+    {
+      "name": "Lokker APK",
+      "sha256": "80728538bccf3594f9f5f46815198876dd7ca923bd252aecc876b1188b3d4279"
+    },
+    {
+      "name": "K12KB APK",
+      "sha256": "4480f9a400bba4abc98643243fb745c600557326e0d6d03f14c2645af23d9c7f"
+    },
+    {
+      "name": "BlackBerryCamera APK",
+      "sha256": "79e33b47debfb0b3f61100ff0d587466ae46eb308e41d2e0d8e1e0d810c17829"
+    }
+  ],
+  "clean_build_verified": false
+}

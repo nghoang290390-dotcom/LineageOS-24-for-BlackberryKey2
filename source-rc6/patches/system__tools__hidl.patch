@@ -1,0 +1,12 @@
+diff --git a/build/hidl_interface.go b/build/hidl_interface.go
+index b517e84318eb6ea82df31f0290769108c4a7fcf4..2fb63428357f17e3c87711e25ab616df3d507f76 100644
+--- a/build/hidl_interface.go
++++ b/build/hidl_interface.go
+@@ -890,6 +890,7 @@ func canInterfaceExist(name string) bool {
+ }
+ 
+ var allAospHidlInterfaces = map[string]bool{
++	"android.frameworks.displayservice@1.0": true,
+ 	"android.frameworks.automotive.display@1.0":    true,
+ 	"android.frameworks.bufferhub@1.0":             true,
+ 	"android.frameworks.cameraservice.common@2.0":  true,

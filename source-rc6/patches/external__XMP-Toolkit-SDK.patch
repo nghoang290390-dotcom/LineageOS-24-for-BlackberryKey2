@@ -1,0 +1,20 @@
+diff --git a/Android.bp b/Android.bp
+index 285475c0ee4292f35a63493a5a0a716d8a70eec4..5a8672b2692f3da948045686a09e23fde17a3fb0 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -15,6 +15,7 @@ license {
+ 
+ cc_library {
+     name: "zuid_md5",
++    vendor_available: true,
+     host_supported: true,
+     sdk_version: "current",
+     stl: "c++_shared",
+@@ -37,6 +38,7 @@ cc_library {
+ cc_library {
+     name: "xmp_toolkit_sdk",
+     host_supported: true,
++    vendor_available: true,
+     sdk_version: "current",
+     stl: "c++_shared",
+     export_include_dirs: [

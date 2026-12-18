@@ -1,0 +1,42 @@
+[
+  {
+    "path": "external/XMP-Toolkit-SDK",
+    "base_commit": "45acb237cd13c19708f963247c732250cd43a4a5",
+    "rc6_commit": "d547d5898d59719015542da4e7f2b736e085608c",
+    "tree": "5610c23fcd9b643d1742934d4acf28634f7e1208",
+    "patch": "external__XMP-Toolkit-SDK.patch",
+    "sha256": "333c001402f903cfb47104a4791ba0ca4414d4e36df47938aa452f084ca8c21a"
+  },
+  {
+    "path": "external/google-highway",
+    "base_commit": "94b90ab8cb9df9b3719a64751ea2fcb62caa3391",
+    "rc6_commit": "627c739540933fc43cb4e36031b2569444c0c653",
+    "tree": "88bbaa08fb39dca6c02c8bded64df26dfdfb89a6",
+    "patch": "external__google-highway.patch",
+    "sha256": "3ca10f75605b48508eb28c658c8bd5c0f7afd485970ffc6e144fed6ba12fc5e6"
+  },
+  {
+    "path": "frameworks/base",
+    "base_commit": "d00cd79b907ed2df8049eb57b5da540bd8b91d04",
+    "rc6_commit": "7d3d3c640a1003a5ca19c8f15f4e53937f29bc85",
+    "tree": "507317442b9acf8a604fdafe52b73d407747e622",
+    "patch": "frameworks__base.patch",
+    "sha256": "851381e1c1abdef9406f9a2807235528a556421a6ef7f6035387754c96ab06ac"
+  },
+  {
+    "path": "packages/apps/AudioFX",
+    "base_commit": "0421f49f115b9a0ec9826d7b51f02302d051cdea",
+    "rc6_commit": "194b3e09400b107cd340c9ccb64d96d8b036c93f",
+    "tree": "e894c81e01bce35b23b42fd0eea80b4e9167ed2c",
+    "patch": "packages__apps__AudioFX.patch",
+    "sha256": "b34c7c765d49d6a840f53d507ca98161b68c1a195fc15a410ef0e0fd8b5d288c"
+  },
+  {
+    "path": "system/tools/hidl",
+    "base_commit": "5d0e05e6535fea94a674a359102bdd42944714f4",
+    "rc6_commit": "843cddc8fb56f18ea225fee563a853583107a0f3",
+    "tree": "db70ba2842c5b9f00dd8d8c4ad3e276c5d466628",
+    "patch": "system__tools__hidl.patch",
+    "sha256": "11d92e7921d3eb77209fa9066e4b8e54ba1e34769db3ec4997b10003891033d5"
+  }
+]

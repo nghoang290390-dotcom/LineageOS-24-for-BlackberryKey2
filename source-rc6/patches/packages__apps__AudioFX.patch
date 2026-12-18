@@ -1,0 +1,13 @@
+diff --git a/src/org/lineageos/audiofx/knobs/KnobContainer.java b/src/org/lineageos/audiofx/knobs/KnobContainer.java
+index 055c86e100b0ccc77a7ac9400227f0f7f279f2d0..2d3a8f140fbe4507ff84d8006e68765d4a8d5d29 100644
+--- a/src/org/lineageos/audiofx/knobs/KnobContainer.java
++++ b/src/org/lineageos/audiofx/knobs/KnobContainer.java
+@@ -256,7 +256,7 @@ public class KnobContainer extends LinearLayout
+         }
+         final boolean speaker = device.getType() == AudioDeviceInfo.TYPE_BUILTIN_SPEAKER;
+ 
+-        mKnobCommander.updateBassKnob(mBassKnob, !speaker);
++        mKnobCommander.updateBassKnob(mBassKnob, true);
+         mKnobCommander.updateVirtualizerKnob(mVirtualizerKnob, !speaker);
+         setKnobVisible(KnobCommander.KNOB_VIRTUALIZER, true);
+     }
